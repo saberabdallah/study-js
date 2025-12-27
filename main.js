@@ -2,29 +2,477 @@
 
 
 // '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+// ............... setintervall 105 .................
+
+
+
+
+
+  // بأستخذام النقر على الزر
+
+// let diviterval = document.querySelector(".setintval");
+// let btn_stop_Setvertial = document.querySelector("button")
+
+//   count_set = setInterval(count2,500);
+
+
+
+//   function count2() {
+//     diviterval.innerHTML -= 1;
+
+//     btn_stop_Setvertial.onclick = function() {
+
+//         clearInterval(count_set);
+
+//     }
+// }
+
+
+
+  // بأستخذام الشرط
+
+// count_set = setInterval(count1,1000);
+
+    // function count1() {
+    //     diviterval.innerHTML -= 1;
+
+    //     if ( diviterval.innerHTML === "0") {
+
+    //         clearInterval(count_set);
+
+    //     }
+    // }
+
+
+
+
+
+
+
+// ........................................
+// setInterval(sayhello1,1000);
+
+//  function sayhello1 () {
+//     console.log("sayhello1");
+//  }
+
+
+
+
+
+
+
+// ........................................
+// setInterval( function() {
+// console.log("salem");
+
+// },1000)
+
+
+
+
+
+
+// '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+// ............... settimeout 104 .................
+
+
+// let btn = document.querySelector("button");
+
+//  counter = setTimeout(sayhello2,3000 , "saber" , 26);
+
+//  function sayhello2 ( name , age ) {
+
+//     console.log( `sayhello2 ${name} I am ${age} years`);
+//  }
+
+//  btn.onclick = function() {
+
+//     clearTimeout(counter);
+    
+//  }
+
+
+
+
+
+// setTimeout(sayhello2,3000 , "saber" , 26);
+
+//  function sayhello2 ( name , age ) {
+
+//     console.log( `sayhello2 ${name} I am ${age} years`);
+
+//  }
+
+
+
+// setTimeout(sayhello1,1000);
+
+//  function sayhello1 () {
+
+//     console.log("sayhello1");
+
+//  }
+
+
+
+
+// setTimeout( function() {
+// console.log("salem");
+
+// }, 3000)
+
+
+
+
+
+
+
+
+
+// '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+// ............... alert 103 .................
+
+
+
+
+// alert ("saber");
+// confirm ("saber");
+// prompt ("saber","write the text try");
+
+
+
+
+
+                //................. confirm ("");............   تعطيك ترو او فولس فقط
+
+// let ele = document.querySelector(".first");
+
+// let confairmMSG = confirm("Are you sure? ")
+// console.log(confairmMSG);
+
+// if (confairmMSG === true) {
+
+//     ele.remove();
+
+// } else {
+
+//     console.log("is not deleted.")
+// }
+
+
+
+
+
+                //................. prompt ("","");  ............  تعطيك القيمة التي يكتبها ال يوزر
+
+// let ele = document.querySelector(".first");
+
+// let promptMSG = prompt("Are you sure?" , " defoult text")
+// console.log(promptMSG);
+
+// if (promptMSG === "yes") {
+
+//     ele.remove();
+
+// } else {
+
+//     console.log("is not deleted.")
+// }
+
+
+
+
+
+
+
+
+
+
+// '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+// ...............  100 .................
+
+
+// let el_div = document.querySelector(".first");
+
+
+
+// function one() {
+//     console.log(" from function one");
+
+//  }
+
+//  function two() {
+//     console.log(" from function two");
+    
+//  }
+
+//  function tree() {
+
+//     console.log(" from function tree");
+
+//  }
+
+
+
+// el_div.onclick = one;   // 1
+
+
+// el_div.onclick = one;   // 2
+// el_div.onclick = two;
+
+
+// el_div.addEventListener = ("click" , function() {
+
+//     console.log(" from function-event one");
+
+// });   
+
+
+// el_div.addEventListener("click" , function() {
+
+//     console.log(" from function-event one");
+
+// });
+
+
+// el_div.addEventListener("click" ,one);
+// el_div.addEventListener("click" ,two);
+// el_div.addEventListener("click" ,tree);
+
+// .....................................................................
+
+
+// el_div.onclick = function() {
+
+//     let el_clon = el_div.cloneNode(true);
+//     el_clon.className = "clone";
+//     console.log(el_clon);
+//     document.body.appendChild(el_clon);
+// }
+
+// el_div.addEventListener("click",one);
+// document.addEventListener("click", two);
+
+
+
+
+
+// ...............   تجربة خاطئة ...............
+
+// function one (e) {
+
+//     if (e.target.id === "clone") {
+
+//         let el_clon = el_div.cloneNode(true);
+//         el_clon.id = "clone";
+//         console.log("this is el-clone");
+//         document.body.appendChild(el_clon);
+
+//     } else {
+
+//         let el_clon = el_div.cloneNode(true);
+//         el_clon.id = "clone";
+//         console.log("this is el-orgin");
+//         document.body.appendChild(el_clon);
+
+//     }
+// }
+
+// .............................
+
+
+
+
+
+
+// ............... ....................  تجربة صحيحة ......................................................
+
+// document.addEventListener("click", function(e) {
+
+    
+//     if ( e.target.className === "e_clone" ) {
+
+//         console.log( "this is e_clone");
+//     }
+
+// })
+
+
+// el_div.onclick = function () {
+
+//    let el_clone = el_div.cloneNode(true);
+//     el_clone.className = "e_clone";
+//     document.body.appendChild(el_clone);
+
+// }
+
+// ....................................................................
+
+
+
+
+
+
+
+
+// function two (e) {
+
+//     if (e.target.className === "clone") {
+
+//         let el_clon = el_div.cloneNode(true);
+//         console.log("this is el-clone");
+//         document.body.appendChild(el_clon);
+//     }
+// }
+
+
+// function lll () {
+
+//     let el_clon = el_div.cloneNode(true);
+//     el_clon.className = "clone";
+//     console.log("this is el-orgin");
+//     document.body.appendChild(el_clon);
+// }
+
+
+// '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+// ............... clone 99 .................
+
+
+// let el_div = document.querySelector(".first");
+// // let el_p = document.querySelector(".elp").cloneNode();
+// let el_p = document.querySelector(".elp").cloneNode(true);
+
+// el_p.id = `${el_p.id}-clone`;
+
+// el_div.appendChild(el_p);
+
+
+
+
+
+// '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+// ............... 98 .................
+
+
+    // let element = document.querySelector(".elp");
+
+    
+    // console.log(element.nextSibling);
+    // console.log(element.previousSibling);
+
+    // console.log("-----------------------------------------------------");
+
+    // console.log(element.nextElementSibling);
+    // console.log(element.previousElementSibling);
+
+    // console.log("-----------------------------------------------------");
+
+
+    // console.log(element.parentElement);
+
+
+    // element.onclick = function() {
+
+        // element.parentElement.style.backgroundColor ="red";
+
+        // element.parentElement.style.cssText =" background-color: red; display: flex;";  
+        
+        // element.previousElementSibling.remove();
+        // element.previousElementSibling.prepend(" i am ");
+        // element.previousElementSibling.append(" my age is 25 years");
+
+
+    // }
+
+
+
+
+
+
+
+
+
+
+// '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+// ...............  97 .................
+
+// let element = document.querySelector("#el");
+// let cretdb = document.createElement("p");
+
+// cretdb.append("saber");             // يتم الاضافة داخل العنصر في البداية
+
+// element.before("add before div from js");             // يتم الاضافة قبل  العنصر 
+// element.after("add after  div from js");             // يتم الاضافة بعد  العنصر  
+
+
+
+// element.append(cretdb);              // يتم الاضافة داخل العنصر في النهاية
+
+// element.prepend(cretdb);              // يتم الاضافة داخل العنصر في البداية
+
+// element.remove();        // يتم حذف  العنصر  كاامل
+
+
+
+
+// '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+// ............... css styling  event 96 .................
+
+
+// let element1 = document.querySelector("#el");
+// let element2= document.querySelector(".h2");
+
+
+
+// element1.style.color = "blue";
+
+// element1.onclick = function() {
+//     element1.style.color = "black";
+//     element1.style.backgroundColor = "red";     // الطريقة الأولى  
+// }
+
+
+// element2.onclick = function() {
+
+//     element2.style.cssText = "font-size: 20px; font-weight: bold; "     // الأفضل    الطريقة الثانية  
+// }
+
+
+// element1.style.removeProperty("font-size");             // يتم حذف التنسيق من ال انلاين
+// element1.style.setProperty("color","white");            // يتم أضافة التنسيق 
+// element1.style.setProperty("font-size","20px" , "important");            // يتم أضافة التنسيق 
+
+
+
+
+
+
+// '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 // ............... dom  event 95 .................
 
 
-    let element = document.getElementById("el");
+    // let element = document.getElementById("el");
 
-    console.log(element.classList);
-    console.log( typeof element.classList);
-    console.log(element.classList.length);
-    console.log(element.classList.contains("one"));
-    console.log(element.classList.contains("saber"));
-    console.log(element.classList.item("2"));
-
-
-    element.onclick = function( ) {
-
-        // element.classList.add("fbfbfb","vvdvdv", "yyyy");
-        // element.classList.remove("one", "first");
-        // element.classList.toggle("saber");
-        // element.classList.toggle("p1");
-        // element.classList.replace("p1","saber");
+    // console.log(element.classList);
+    // console.log( typeof element.classList);
+    // console.log(element.classList.length);
+    // console.log(element.classList.contains("one"));
+    // console.log(element.classList.contains("saber"));
+    // console.log(element.classList.item("2"));
 
 
-    }
+    // element.onclick = function( ) {
+
+    //     // element.classList.add("fbfbfb","vvdvdv", "yyyy");
+    //     // element.classList.remove("one", "first");
+    //     // element.classList.toggle("saber");
+    //     // element.classList.toggle("p1");
+    //      element.classList.replace("p1","saber");
+
+
+    // }
 
     
 
